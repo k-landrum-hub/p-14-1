@@ -42,12 +42,12 @@ int main() {
 			<< ": " << *maxPtr << '\n';
 	}
 
-	//if (minPtr != nullptr) {
-	//	cout << "Minimum value is element #" << (minPtr - values)
-	//		<< ": " << *minPtr << '\n';
-	//}
+	/*if (minPtr != nullptr) {
+		cout << "Minimum value is element #" << (minPtr - values)
+			<< ": " << *minPtr << '\n';
+	}
 
-	return 0;
+	return 0;*/
 }
 
 double average(double* a, int size) {
@@ -58,4 +58,22 @@ double average(double* a, int size) {
 	return total/size;
 }
 
+double* maximum(double* a, int size) {
+	double* maxPtr = a;
+	for (int i = 1; i < size; i++) {
+		if (*maxPtr < a[i]) {
+			maxPtr = &a[i];
+		}
+	}
+	return maxPtr;
+}
 
+/*double* minimum(double* a, int size) {
+	double* minPtr = a;
+	for (int i = 1; i < size; i++) {
+		if (*minPtr > a[i]) {
+			minPtr = &a[i];
+		}
+	}
+	return minPtr;
+}*/
