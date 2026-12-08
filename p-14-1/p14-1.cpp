@@ -33,7 +33,7 @@ int main() {
 
 	double avg = average(values, size);
 	double* maxPtr = maximum(values, size);
-	//double* minPtr = minimum(values, size);
+	double* minPtr = minimum(values, size);
 
 	cout << "Average is " << avg << '\n';
 
@@ -42,12 +42,12 @@ int main() {
 			<< ": " << *maxPtr << '\n';
 	}
 
-	/*if (minPtr != nullptr) {
+	if (minPtr != nullptr) {
 		cout << "Minimum value is element #" << (minPtr - values)
 			<< ": " << *minPtr << '\n';
 	}
 
-	return 0;*/
+	return 0;
 }
 
 double average(double* a, int size) {
@@ -68,7 +68,7 @@ double* maximum(double* a, int size) {
 	return maxPtr;
 }
 
-/*double* minimum(double* a, int size) {
+double* minimum(double* a, int size) {
 	double* minPtr = a;
 	for (int i = 1; i < size; i++) {
 		if (*minPtr > a[i]) {
@@ -76,4 +76,4 @@ double* maximum(double* a, int size) {
 		}
 	}
 	return minPtr;
-}*/
+}
